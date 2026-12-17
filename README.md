@@ -1,16 +1,49 @@
-## Hi there 👋
 
-<!--
-**quedescadets/quedescadets** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Quedescadets
 
-Here are some ideas to get you started:
+### Discover the World. Travel Beyond.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Us
+
+Quedescadets is a developing travel and tourism brand focused on destination discovery, vacation planning, and memorable travel experiences.
+
+Our goal is to help travelers explore new destinations and discover travel opportunities that match their interests and preferences.
+
+## Travel Categories
+
+- International travel
+- Beach vacations
+- Adventure tourism
+- Family vacations
+- Romantic getaways
+- Luxury travel
+- Cultural experiences
+- Destination guides
+
+## Our Mission
+
+To make travel discovery simpler, inspiring, and accessible through a modern digital experience.
+
+## Our Vision
+
+To become a trusted travel brand recognized for quality, professionalism, and customer-focused experiences.
+
+## Our Values
+
+- Integrity
+- Professionalism
+- Transparency
+- Innovation
+- Customer satisfaction
+
+## Official Website
+
+https://quedescadets.github.io/
+
+## About This Repository
+
+This repository contains the official website project for Quedescadets, designed to showcase travel destinations and provide information about the brand.
+
+## Copyright
+
+© 2026 Quedescadets. All rights reserved.
